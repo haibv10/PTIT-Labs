@@ -1,0 +1,27 @@
+[submodule "Robot"]
+	path = Robot
+	url = https://github.com/haihbv/Robot.git
+[submodule "do-an-thiet-ke-he-thong-so"]
+	path = do-an-thiet-ke-he-thong-so
+	url = https://github.com/haixauxa/do-an-thiet-ke-he-thong-so.git
+[submodule "he-thong-nhung"]
+	path = he-thong-nhung
+	url = https://github.com/haixauxa/he-thong-nhung.git
+[submodule "ky-thuat-vi-xu-ly"]
+	path = ky-thuat-vi-xu-ly
+	url = https://github.com/haixauxa/ky-thuat-vi-xu-ly.git
+[submodule "on-tap-ky-thuat-vi-xu-ly"]
+	path = on-tap-ky-thuat-vi-xu-ly
+	url = https://github.com/haihbv/on-tap-ky-thuat-vi-xu-ly.git
+[submodule "on_tap_thiet_ke_logic_so"]
+	path = on_tap_thiet_ke_logic_so
+	url = https://github.com/haihbv/on_tap_thiet_ke_logic_so.git
+[submodule "ota"]
+	path = ota
+	url = https://github.com/haihbv/ota.git
+[submodule "smart_fan"]
+	path = smart_fan
+	url = https://github.com/haihbv/smart_fan.git
+[submodule "stm32Utils"]
+	path = stm32Utils
+	url = https://github.com/haihbv/stm32Utils.git

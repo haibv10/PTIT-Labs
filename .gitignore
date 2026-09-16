@@ -1,0 +1,13 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings for this archive
+.idea/
+.vscode/
+*.code-workspace
+
+# Temporary files
+*.swp
+*.swo
+*~
