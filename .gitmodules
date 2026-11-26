@@ -1,11 +1,11 @@
 [submodule "Robot"]
 	path = Robot
 	url = https://github.com/haihbv/Robot.git
-[submodule "do-an-thiet-ke-he-thong-so"]
-	path = do-an-thiet-ke-he-thong-so
+[submodule "riscv-soc-tangnano9k"]
+	path = riscv-soc-tangnano9k
 	url = https://github.com/haibv10/riscv-soc-tangnano9k.git
-[submodule "he-thong-nhung"]
-	path = he-thong-nhung
+[submodule "stm32-can-freertos"]
+	path = stm32-can-freertos
 	url = https://github.com/haibv10/stm32-can-freertos.git
 [submodule "on-tap-ky-thuat-vi-xu-ly"]
 	path = on-tap-ky-thuat-vi-xu-ly

@@ -12,8 +12,8 @@ Tập hợp source phục vụ học tập và các project embedded. Mỗi thư
 | [Smart Fan](./smart_fan) | ESP32 điều khiển quạt IR và động cơ bằng giọng nói. |
 | [Ôn Tập Thiết Kế Logic Số](./on_tap_thiet_ke_logic_so) | Bài tập và source HDL cho Thiết kế logic số. |
 | [Ôn Tập Kỹ Thuật Vi Xử Lý](./on-tap-ky-thuat-vi-xu-ly) | Tài liệu và bài thực hành Kỹ thuật vi xử lý. |
-| [Đồ Án Thiết Kế Hệ Thống Số](./do-an-thiet-ke-he-thong-so) | RISC-V RV32I SoC 5 tầng pipeline trên FPGA Tang Nano 9K. |
-| [Hệ Thống Nhúng](./he-thong-nhung) | Mạng CAN 3 node STM32 với FreeRTOS: sensor, actuator, gateway. |
+| [Đồ Án Thiết Kế Hệ Thống Số](./riscv-soc-tangnano9k) | RISC-V RV32I SoC 5 tầng pipeline trên FPGA Tang Nano 9K. |
+| [Hệ Thống Nhúng](./stm32-can-freertos) | Mạng CAN 3 node STM32 với FreeRTOS: sensor, actuator, gateway. |
 
 ## Clone
 
