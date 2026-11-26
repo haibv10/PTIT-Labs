@@ -1,4 +1,4 @@
-# PTIT Source Archive
+# PTIT Labs
 
 Tập hợp source phục vụ học tập và các project embedded. Mỗi thư mục là một Git submodule, liên kết đến repository gốc và giữ lịch sử riêng.
 
@@ -12,14 +12,13 @@ Tập hợp source phục vụ học tập và các project embedded. Mỗi thư
 | [Smart Fan](./smart_fan) | ESP32 điều khiển quạt IR và động cơ bằng giọng nói. |
 | [Ôn Tập Thiết Kế Logic Số](./on_tap_thiet_ke_logic_so) | Bài tập và source HDL cho Thiết kế logic số. |
 | [Ôn Tập Kỹ Thuật Vi Xử Lý](./on-tap-ky-thuat-vi-xu-ly) | Tài liệu và bài thực hành Kỹ thuật vi xử lý. |
-| [Kỹ Thuật Vi Xử Lý](./ky-thuat-vi-xu-ly) | STM32F103 robot firmware. |
-| [Đồ Án Thiết Kế Hệ Thống Số](./do-an-thiet-ke-he-thong-so) | RISC-V RV32I SoC trên FPGA. |
-| [Hệ Thống Nhúng](./he-thong-nhung) | Bài tập STM32F103 cho môn Hệ thống nhúng. |
+| [Đồ Án Thiết Kế Hệ Thống Số](./do-an-thiet-ke-he-thong-so) | RISC-V RV32I SoC 5 tầng pipeline trên FPGA Tang Nano 9K. |
+| [Hệ Thống Nhúng](./he-thong-nhung) | Mạng CAN 3 node STM32 với FreeRTOS: sensor, actuator, gateway. |
 
 ## Clone
 
 ```bash
-git clone --recurse-submodules https://github.com/haixauxa/ptit-source-archive.git
+git clone --recurse-submodules https://github.com/haibv10/PTIT-Labs.git
 ```
 
 Với bản clone đã có, khởi tạo các submodule bằng:

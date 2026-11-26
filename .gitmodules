@@ -3,13 +3,10 @@
 	url = https://github.com/haihbv/Robot.git
 [submodule "do-an-thiet-ke-he-thong-so"]
 	path = do-an-thiet-ke-he-thong-so
-	url = https://github.com/haixauxa/do-an-thiet-ke-he-thong-so.git
+	url = https://github.com/haibv10/riscv-soc-tangnano9k.git
 [submodule "he-thong-nhung"]
 	path = he-thong-nhung
-	url = https://github.com/haixauxa/he-thong-nhung.git
-[submodule "ky-thuat-vi-xu-ly"]
-	path = ky-thuat-vi-xu-ly
-	url = https://github.com/haixauxa/ky-thuat-vi-xu-ly.git
+	url = https://github.com/haibv10/stm32-can-freertos.git
 [submodule "on-tap-ky-thuat-vi-xu-ly"]
 	path = on-tap-ky-thuat-vi-xu-ly
 	url = https://github.com/haihbv/on-tap-ky-thuat-vi-xu-ly.git
